@@ -82,7 +82,7 @@ export const TECH_STACK = [
     "Javascript",
 ];
 
-export const START = [
+export const STATS = [
 
     { number: "50", label: "Projects Complete" },
     { number: "3+", label: "Years Experience" },
