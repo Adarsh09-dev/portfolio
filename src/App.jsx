@@ -11,6 +11,7 @@ const App = () => {
       <Navbar />
       <HeroSection />
       <SkillsSection />
+      <ProjectsSection />
     </div>
    </ThemeProvider>
   )
