@@ -1,5 +1,6 @@
 import { useRef } from "react";
-import { motion, useInView, useView } from "framer-motion";
+// import { motion, useInView, useView } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import {
   ArrowRight,
   Code2,
@@ -11,6 +12,7 @@ import { useTheme } from "../../context/ThemeContext";
 import { PROJECTS } from "../../uitils/data";
 import ProjectCard from "../ProjectCard";
 import { containerVariants, itemVariants } from "../../uitils/helper";
+
 
 
 const ProjectsSection = () => {
