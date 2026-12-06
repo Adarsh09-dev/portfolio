@@ -1,5 +1,4 @@
 import { useRef } from "react";
-// import { motion, useInView, useView } from "framer-motion";
 import { motion, useInView } from "framer-motion";
 import {
   ArrowRight,
@@ -28,7 +27,7 @@ const ProjectsSection = () => {
   >
     {/* Background Element */}
     <div className="absolute inset-0 overflow-hidden">
-      <div className={`absolute tap-20 left-1/4 w-96 h-96 rounded-full blur-3xl opacity-5 ${isDarkMode ? "bg-blue-500" : "bg-blue-400"
+      <div className={`absolute top-20 left-1/4 w-96 h-96 rounded-full blur-3xl opacity-5 ${isDarkMode ? "bg-blue-500" : "bg-blue-400"
         }`} />
 
       <div className={`absolute bottom-20 right-1/4 w-80 rounded-full blur-3xl opacity-5 ${isDarkMode ? "bg-purple-500" : "bg-purple-400"
@@ -44,7 +43,9 @@ const ProjectsSection = () => {
           className="text-center mb-20"
         >
           <motion.div
-            variants={`text-sm uppercase tacking-widest ${isDarkMode ? "text-gray-500" : "text-gray-600"} mb-4`}
+            variants={itemVariants}
+            className={`text-sm uppercase tracking-widest ${isDarkMode ? "text-gray-500" : "text-gray-600"
+              } mb-4`}
           >
             Featured work
           </motion.div>
@@ -63,24 +64,33 @@ const ProjectsSection = () => {
               }max-w-2xl mx-auto font-light`}
           >
 
-            A collection of projects that showcase my experties in building
-            mordern web applicatoin and soving complex problem.
+            A collection of projects that showcase my expertise in building
+            modern web applications and  complex problem.
 
           </motion.p>
         </motion.div>
 
-{/* Project Grid */}
-<motion.div
-initial="hidden"
-animate={isInView ? "visible" : "hidden"}
-variants={containerVariants}
-className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
->
+        {/* Project Grid */}
+        <motion.div
+          initial="hidden"
+          animate={isInView ? "visible" : "hidden"}
+          variants={containerVariants}
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+        >
 
-  {PROJECTS.map((project, index) => (
-    <ProjectCard key={project.id}   project={project} index={index} isDarkMode />
-  ))}
-</motion.div>
+          {PROJECTS.map((project, index) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              index={index}
+              isDarkMode={isDarkMode}
+            
+              />
+          ))}
+
+
+
+        </motion.div>
 
 
       </div>

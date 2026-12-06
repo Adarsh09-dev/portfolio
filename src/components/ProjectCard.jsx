@@ -32,7 +32,7 @@ const ProjectCard = ({ project,  isDarkMode }) => {
 
       <div className="relative overflow-hidden">
         <img
-          src={project.image}
+          src={project.images}
           alt={project.title}
            loading="lazy"
           className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"
