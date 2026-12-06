@@ -2,7 +2,8 @@ import { motion } from "framer-motion"
 import { ExternalLink } from "lucide-react"
 
 import { FiGithub } from "react-icons/fi"
-const ProjectCard = ({ project, index, isDarkMode }) => {
+// index
+const ProjectCard = ({ project,  isDarkMode }) => {
   const cardVariants = {
     hidden: { y: 20, opacity: 0 },
     visible: {
@@ -33,6 +34,7 @@ const ProjectCard = ({ project, index, isDarkMode }) => {
         <img
           src={project.image}
           alt={project.title}
+           loading="lazy"
           className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105"
         />
 

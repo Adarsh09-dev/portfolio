@@ -3,6 +3,8 @@ import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import HeroSection from './components/section/HeroSection';
 import SkillsSection from './components/section/SkillsSection';
+import ProjectsSection from './components/section/ProjectsSection';
+
 
 const App = () => {
   return (
