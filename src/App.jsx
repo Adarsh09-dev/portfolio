@@ -6,6 +6,7 @@ import SkillsSection from './components/section/SkillsSection';
 import ProjectsSection from './components/section/ProjectsSection';
 
 
+
 const App = () => {
   return (
    <ThemeProvider>
