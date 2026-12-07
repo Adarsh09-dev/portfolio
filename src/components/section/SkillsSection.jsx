@@ -123,7 +123,7 @@ const SkillsSection = () => {
 
                         <div className="space-y-4">
                             {category.skills.map((skill, skillIndex) => (
-                                <div key={skill.name} className="">
+                                <div key={skill.name} className="group">
                                     <div className="flex justify-between items-center mb-2">
 
                                         <span className="text-sm font-medium">{skill.name}</span>
