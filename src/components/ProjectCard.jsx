@@ -35,7 +35,7 @@ const ProjectCard = ({ project, isDarkMode }) => {
         } backdrop-blur-sm`}
       >
         {/* Project Image */}
-        <div className="relative w-full h-[250px] overflow-hidden bg-gray-200">
+        <div className="relative overflow-hidden">
           <img
             src={project.image}
             alt={project.title}
@@ -99,9 +99,9 @@ const ProjectCard = ({ project, isDarkMode }) => {
         </div>
 
         {/* Project Details */}
-        <div className="p-5">
+        <div className="p-6">
           <h3
-            className={`text-xl font-semibold mb-2 ${
+            className={`text-xl font-semibold mb-3 ${
               isDarkMode ? "text-white" : "text-gray-900"
             }`}
           >
@@ -116,7 +116,7 @@ const ProjectCard = ({ project, isDarkMode }) => {
             {project.description}
           </p>
 
-          {/* Technology Tags */}
+          {/* Tech stack Tags */}
           <div className="flex flex-wrap gap-2 mt-4">
             {project.tags?.map((tag, index) => (
               <span
